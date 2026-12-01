@@ -1,6 +1,6 @@
 # The Purdue Model: Visual Reference
 
-\`\`\`mermaid
+```mermaid
 graph TD
     classDef enterprise fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
     classDef scada fill:#fff3e0,stroke:#e65100,stroke-width:2px;
@@ -33,4 +33,4 @@ graph TD
     L3_1 --> L2_1
     L2_1 --> L1_1
     L1_1 --> L0_1
-\`\`\`
+```
