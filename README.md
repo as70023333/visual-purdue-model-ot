@@ -1,1 +1,0 @@
-# visual-purdue-model-ot
